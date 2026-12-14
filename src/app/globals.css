@@ -392,7 +392,7 @@ footer a {
   outline-color: var(--ink);
 }
 .card h2 {
-  max-width: 7em;
+  max-width: min(7em, 100% - 104px);
   margin: 0 0 18px;
   font: 400 46px/0.9 var(--cut);
 }
